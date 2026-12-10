@@ -3,7 +3,7 @@
  "package": "svgpathtools",
  "version": "1.0.0",
  "title": "مكتبة svgpathtools للغة APL",
- "description": "مكتبة svgpathtools للغة APL. كلمات عربية للغة APL تلف حزمة svgpathtools.",
+ "description": "تحليل مسارات SVG ومنحنيات بيزييه بأسماء عربية: الطول والقصّ.",
  "entry": "svgpathtools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

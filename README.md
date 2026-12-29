@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة svgpathtools للغة APL
 
 مكتبة svgpathtools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `svgpathtools`.
